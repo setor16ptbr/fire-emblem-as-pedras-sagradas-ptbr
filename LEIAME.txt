@@ -1,0 +1,268 @@
+================================================================================
+
+     ####  #####  #####   ###   ####        #     ###
+    #      #        #    #   #  #   #      ##    #
+     ###   ###      #    #   #  ####        #    ####
+        #  #        #    #   #  #  #        #    #   #
+    ####   #####    #     ###   #   #      ###    ###
+
+                          S E T O R   1 6
+                 traduções de jogos para o português
+
+================================================================================
+
+                      FIRE EMBLEM: AS PEDRAS SAGRADAS
+                       Fire Emblem: The Sacred Stones
+                    tradução para o português do Brasil
+                              versão 0.9.0
+                         25 de dezembro de 2026
+
+================================================================================
+ ÍNDICE
+================================================================================
+
+  1. O jogo
+  2. Sobre esta tradução
+  3. O que você precisa
+  4. Como aplicar o patch
+  5. Notas de tradução (para puristas)
+  6. Problemas conhecidos e limitações
+  7. Detalhes técnicos
+  8. Uso de inteligência artificial
+  9. Créditos e agradecimentos
+ 10. Histórico de versões
+ 11. Aviso legal
+
+================================================================================
+ 1. O JOGO
+================================================================================
+
+  Título .......... Fire Emblem: The Sacred Stones (no Japão, Fire Emblem:
+                    Seima no Kouseki, 聖魔の光石)
+  Plataforma ...... Game Boy Advance
+  Produção ........ Intelligent Systems; publicado pela Nintendo (2004 no
+                    Japão, 2005 na América)
+  Gênero .......... RPG tático
+  Versão base ..... Fire Emblem: The Sacred Stones (USA, Australia)
+
+  Há oitocentos anos, cinco Pedras Sagradas selaram o Rei Demoníaco, e o
+  continente de Magvel viveu em paz. Um dia o Império de Grado invade
+  Renais, o velho aliado. A princesa Eirika foge do castelo com o cavaleiro
+  Seth, e o irmão gêmeo dela, Ephraim, luta sumido atrás das linhas
+  inimigas. Os dois querem saber por que Lyon, o amigo de infância e
+  príncipe de Grado, começou essa guerra.
+
+  É o oitavo jogo da série. A história não depende de nenhum outro, o que
+  faz dele uma boa porta de entrada.
+
+================================================================================
+ 2. SOBRE ESTA TRADUÇÃO
+================================================================================
+
+  Todo o texto do jogo está em português, mais de 3.100 mensagens:
+
+    - as rotas de Eirika e de Ephraim, as conversas de apoio e os finais
+      dos personagens;
+    - tutoriais, menus, itens, armas, magias, classes, descrições, janelas
+      de ajuda (botão R) e mensagens de batalha;
+    - os gráficos com texto: tela-título, lenda da abertura, menus, títulos
+      de capítulo, nomes no mapa-múndi, demonstração de classes, faixas de
+      turno, status, preparação, batalha (PRE, DAN, Novo nível!), Arena Link
+      e fim de jogo.
+
+  A fonte do jogo ganhou ã, õ, Ã e Õ, que faltavam.
+
+  A tradução é nova, feita do zero, sobre a versão americana, com o roteiro
+  japonês ao lado. Depois de pronta, passou por uma revisão só da voz dos
+  personagens, em que 229 falas foram reescritas. Nenhum texto, fonte ou
+  gráfico de traduções anteriores foi usado.
+
+================================================================================
+ 3. O QUE VOCÊ PRECISA
+================================================================================
+
+  A ROM americana original, sem nenhum patch:
+
+    Fire Emblem: The Sacred Stones (USA, Australia)
+    Arquivo .gba, 16.777.216 bytes (16 MiB)
+      CRC32 : A47246AE
+      MD5   : 005531fef9efbb642095fb8f64645236
+      SHA-1 : c25b145e37456171ada4b0d440bf88a19f4d509f
+
+  Confira o seu arquivo antes de aplicar (por exemplo, no site
+  https://www.romhacking.net/hash/ ou com qualquer programa de checksum). Se
+  o CRC32 for outro, o patch não vai funcionar.
+
+  As ROMs europeia, japonesa e do Virtual Console NÃO servem. Se a ROM
+  estiver em .zip ou .7z, extraia o .gba antes.
+
+================================================================================
+ 4. COMO APLICAR O PATCH
+================================================================================
+
+  Arquivo: Fire Emblem - The Sacred Stones (USA, Australia) [PT-BR v0.9.0] (Setor 16).bps
+
+    - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
+      Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
+      em "Apply patch". O site baixa a ROM traduzida.
+    - Flips (Floating IPS), em qualquer sistema: "Apply Patch", escolha o
+      .bps, a ROM original e onde salvar a traduzida.
+
+  Depois de aplicar, a ROM traduzida deve ter:
+
+      Tamanho : 33.554.432 bytes
+      CRC32   : 73D325E5
+      SHA-1   : 3614fcace8b4f808d8ee6ea972be835456b19fad
+
+  Abra a ROM no emulador. A tela-título deve mostrar "As Pedras Sagradas" e,
+  embaixo, "Tradução: Setor 16".
+
+  Saves: comece um jogo novo. Não testamos saves (.sav) da versão americana
+  nem de outras traduções. Se for tentar com o seu, guarde uma cópia antes.
+  Estados salvos do emulador, feitos em outra ROM, não servem.
+
+================================================================================
+ 5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
+================================================================================
+
+  5.1 Regras gerais
+
+    - O inglês oficial dá a forma, a imagem e o humor da fala. O japonês
+      confere fatos, relações e tratamentos.
+    - Nomes de personagens e de lugares seguem a grafia ocidental da série.
+    - Cada personagem tem um jeito fixo de falar, que vale para a história e
+      para as conversas de apoio.
+
+  5.2 Onde seguimos o japonês contra o inglês
+
+    - Um soldado se despede de Duessel. No inglês, ele pede para mandar os
+      veteranos a Frelia; no japonês, entrega um presente para o cavaleiro
+      jovem que mais crescer. O jogo dá mesmo um Brasão de Cavaleiro logo
+      depois da fala.
+    - As últimas palavras de Duessel: "This is nothing!" no inglês, uma
+      aceitação serena no japonês e aqui.
+
+  5.3 Termos centrais
+
+    聖魔の光石 ............ As Pedras Sagradas, pelo título americano
+    聖石 .................. Pedra Sagrada
+    魔王 .................. Rei Demoníaco, como no Fire Emblem Heroes
+    帝国三騎 .............. Trio Imperial
+    generais de Grado ..... Obsidiana, Pedra do Sol, Pedra da Lua, Fluorita,
+                            Olho de Tigre e Berilo Sangrento
+
+    As armas que existem no Fire Emblem Heroes, o único jogo da série com
+    tradução oficial em português do Brasil, seguem o nome dele, abreviado
+    quando não cabe: Findaginete, Aniquiladura, Rapieira. Itens, armas,
+    classes e siglas seguem o mesmo glossário das outras traduções de Fire
+    Emblem do Setor 16.
+
+  5.4 Gênero
+
+    - As classes têm forma feminina: Vanessa é Cavaleira Pégaso, Lute é
+      Maga. O jogo só tinha um nome para os dois.
+    - "Você" é o tratamento padrão. Com a realeza: Alteza, Majestade, o
+      senhor, a senhora.
+
+  5.5 Siglas e menus
+
+    A tela é pequena e várias palavras precisaram de abreviação: PV (pontos
+    de vida), For, Mag, Hab, Vel, Sor, Def, Res, Fís, Mov, Prec, Esq, Crít,
+    Atq, Nv. Na tela de batalha: PRE, DAN e CRI. Nomes de item longos também
+    são abreviados: "Esp. ferro", "Mach. ferro".
+
+  5.6 O que fica como no original
+
+    - O nome FIRE EMBLEM no logo e os créditos da equipe.
+
+================================================================================
+ 6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
+================================================================================
+
+  - O jogo ainda não foi zerado do começo ao fim com a tradução nem testado
+    em um console de verdade.
+  - A ROM traduzida tem 32 MB, o tamanho máximo de um cartucho de Game Boy
+    Advance. Não foi testada em flashcart.
+  - A Arena Link foi traduzida, mas não testada entre dois aparelhos.
+
+  Qualquer bug, texto cortado ou travamento, é só avisar em
+  https://github.com/setor16ptbr/fire-emblem-as-pedras-sagradas-ptbr/issues
+  e contar:
+    - onde estava e o que fez antes;
+    - se puder, um print e o save (.sav) ou o estado salvo do emulador.
+
+================================================================================
+ 7. DETALHES TÉCNICOS
+================================================================================
+
+  - O texto do jogo fica comprimido (Huffman) numa tabela de 3.404
+    mensagens. Ele foi extraído, traduzido e comprimido de novo com o mesmo
+    esquema.
+  - A ROM passou de 16 para 32 MB para caber texto e gráficos novos. O
+    conteúdo novo ocupa menos de 1 MB.
+  - Um programa confere a largura de cada linha contra o espaço da tela em
+    que ela aparece, e outro relê o texto inteiro da ROM pronta.
+
+================================================================================
+ 8. USO DE INTELIGÊNCIA ARTIFICIAL
+================================================================================
+
+  Esta tradução foi feita com ajuda de modelos de IA, sob direção e revisão
+  humana. A divisão de trabalho foi esta:
+
+  Claude (Anthropic)
+    - Tradução a partir do inglês e do japonês e revisão de voz.
+    - Ferramentas, montagem do patch, testes em emulador e gráficos montados
+      com as letras originais do jogo.
+
+  Gemini
+    - Só as letras de "Novo nível!", feitas para A Espada Ardente e
+      reaproveitadas aqui.
+
+  Direção e revisão humana (Epion, Setor 16)
+    - Decisões de nomes, tom e vozes, e aprovação das falas reescritas.
+
+================================================================================
+ 9. CRÉDITOS E AGRADECIMENTOS
+================================================================================
+
+  SETOR 16
+
+    Epion ........ tradução, direção do projeto e revisão
+
+  REFERÊNCIAS
+
+    fireemblem8u . descompilação da versão americana (FireEmblemUniverse)
+    fireemblem8j . descompilação da versão japonesa
+                   Usadas para entender o jogo. O patch não usa código
+                   delas.
+
+  AGRADECIMENTOS
+
+    Intelligent Systems e Nintendo ............. pelo jogo
+
+================================================================================
+ 10. HISTÓRICO DE VERSÕES
+================================================================================
+
+  v0.9.0 (25/12/2026)
+    - Primeira versão. Todo o texto e os gráficos com texto em português;
+      fonte com todos os acentos.
+
+================================================================================
+ 11. AVISO LEGAL
+================================================================================
+
+  Esta é uma tradução de fã, sem fins lucrativos e sem relação com a
+  Nintendo ou a Intelligent Systems. Fire Emblem e todo o conteúdo do jogo
+  pertencem aos seus donos.
+
+  Este pacote contém só o patch: nenhum arquivo do jogo. Não pedimos nem
+  distribuímos ROMs. Use o patch com um cartucho que você tenha.
+
+  O patch é livre para distribuição, desde que inalterado e com este
+  LEIAME. Não venda.
+
+================================================================================
+                              Setor 16 · 2026
+================================================================================
