@@ -62,7 +62,7 @@ nenhum patch:
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.gba`, 16.777.216 bytes) | `A47246AE` | `c25b145e37456171ada4b0d440bf88a19f4d509f` |
-| Traduzida v0.9.0 (33.554.432 bytes) | `73D325E5` | `3614fcace8b4f808d8ee6ea972be835456b19fad` |
+| Traduzida v0.9.1 (33.554.432 bytes) | `CB445876` | `3cc3dca788ff0538b46e30b1029f1ea468c52f75` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. As ROMs europeia, japonesa e do Virtual Console **não**

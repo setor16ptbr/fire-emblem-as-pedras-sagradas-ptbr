@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## v0.9.1 (25/12/2026)
+
+- 137 balões de fala reescritos em 96 conversas, depois de reler a história inteira
+  ao lado do japonês e do inglês: frases com o sentido trocado e trechos pouco naturais.
+- Amelia e Selena agora são sempre chamadas de "soldada".
+- Só o texto mudou. Gráficos, fonte e nomes são os mesmos da v0.9.0.
+
 ## v0.9.0 (25/12/2026)
 
 - Primeira versão.
