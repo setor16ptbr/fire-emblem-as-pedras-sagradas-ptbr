@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## v0.9.2 (26/12/2026)
+
+- Dois nomes ajustados ao padrão das outras traduções de Fire Emblem do Setor 16: o nome
+  genérico "Inimigo" virou "Oponente", e "ladrão honrado", num dos finais de personagem,
+  virou "ladrão justo".
+- O resto do texto e os gráficos são os mesmos da v0.9.1.
+
 ## v0.9.1 (25/12/2026)
 
 - 137 balões de fala reescritos em 96 conversas, depois de reler a história inteira
