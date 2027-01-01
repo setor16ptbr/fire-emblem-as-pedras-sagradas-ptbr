@@ -14,8 +14,8 @@
                       FIRE EMBLEM: AS PEDRAS SAGRADAS
                        Fire Emblem: The Sacred Stones
                     tradução para o português do Brasil
-                              versão 0.9.2
-                         26 de dezembro de 2026
+                              versão 0.9.3
+                         31 de dezembro de 2026
 
 ================================================================================
  ÍNDICE
@@ -74,8 +74,9 @@
 
   A tradução é nova, feita do zero, sobre a versão americana, com o roteiro
   japonês ao lado. Depois de pronta, passou por uma revisão só da voz dos
-  personagens, em que 229 falas foram reescritas. Nenhum texto, fonte ou
-  gráfico de traduções anteriores foi usado.
+  personagens, em que 229 falas foram reescritas, e por outra só dos fatos,
+  ao lado do japonês. Nenhum texto, fonte ou gráfico de traduções anteriores
+  foi usado.
 
 ================================================================================
  3. O QUE VOCÊ PRECISA
@@ -100,7 +101,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Fire Emblem - The Sacred Stones (USA, Australia) [PT-BR v0.9.2] (Setor 16).bps
+  Arquivo: Fire Emblem - The Sacred Stones (USA, Australia) [PT-BR v0.9.3] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -111,8 +112,8 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 33.554.432 bytes
-      CRC32   : 8D759109
-      SHA-1   : 38a3297d0833601941c16d7cab828d59f53ff16c
+      CRC32   : 1F15E69D
+      SHA-1   : 96441503af2363423b0a2c21a082610b704d9186
 
   Abra a ROM no emulador. A tela-título deve mostrar "As Pedras Sagradas" e,
   embaixo, "Tradução: Setor 16".
@@ -175,6 +176,32 @@
 
     - O nome FIRE EMBLEM no logo e os créditos da equipe.
 
+  5.7 O que muda no jogo: duas lojas secretas
+
+    As versões americana e japonesa vendem itens diferentes nas lojas
+    secretas dos capítulos 14 e 19. Aqui cada loja junta as duas listas, nas
+    rotas de Eirika e de Ephraim. Os preços são os do jogo. É a única
+    mudança que não é de texto, fonte ou gráfico.
+
+    Capítulo 14, 20 itens (o máximo que a loja mostra):
+      Espad. aço, Espad. prata, Quebra-lanc., Quebra-mac., Quebra-esp.,
+      Arco letal, Rajada, Purga, Barreira, Reparo, Recuperação, Manto anjo,
+      Anel energia, Gazua, Brasão herói, Brasão cav., Flecha Órion,
+      Chicote Elísio, Anel guia e Selo oceano.
+      A americana vendia 16. Entraram Quebra-lanc., Quebra-mac.,
+      Quebra-esp., Rajada, Purga, Recuperação, Manto anjo e Anel energia.
+      As duas listas somam 24, então quatro armas que só a americana vendia
+      ali saíram: Espada letal, Lança letal, Mach. letal e Mach. batal.
+
+    Capítulo 19, 17 itens (as duas listas completas):
+      Shamshir, Pique, Mach. batal., Barreira, Reparo, Manto anjo, Anel
+      energia, Livro secr., Asas veloz., Ícone deusa, Escudo drag., Brasão
+      herói, Brasão cav., Flecha Órion, Chicote Elísio, Anel guia e Selo
+      oceano.
+      A americana vendia 8. Entraram Shamshir, Pique, Mach. batal., Manto
+      anjo, Anel energia, Livro secr., Asas veloz., Ícone deusa e Escudo
+      drag. Nada saiu.
+
 ================================================================================
  6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
 ================================================================================
@@ -184,6 +211,8 @@
   - A ROM traduzida tem 32 MB, o tamanho máximo de um cartucho de Game Boy
     Advance. Não foi testada em flashcart.
   - A Arena Link foi traduzida, mas não testada entre dois aparelhos.
+  - As listas das duas lojas secretas foram abertas e roladas até o fim no
+    emulador, num mapa de teste. Falta visitar cada uma no próprio capítulo.
 
   Qualquer bug, texto cortado ou travamento, é só avisar em
   https://github.com/setor16ptbr/fire-emblem-as-pedras-sagradas-ptbr/issues
@@ -200,8 +229,8 @@
     esquema.
   - A ROM passou de 16 para 32 MB para caber texto e gráficos novos. O
     conteúdo novo ocupa menos de 1 MB.
-  - Um programa confere a largura de cada linha contra o espaço da tela em
-    que ela aparece, e outro relê o texto inteiro da ROM pronta.
+  - Um programa mede as linhas de diálogos, menus e nomes contra o limite
+    de cada tipo de caixa. Outro relê as mensagens da ROM pronta.
 
 ================================================================================
  8. USO DE INTELIGÊNCIA ARTIFICIAL
@@ -244,6 +273,18 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v0.9.3 (31/12/2026)
+    Mudança no jogo:
+    - Lojas secretas dos capítulos 14 e 19 com itens das versões americana e
+      japonesa. É a primeira mudança no conteúdo do jogo (ver 5.7).
+    Texto:
+    - Texto relido ao lado do japonês, só para conferir os fatos. Com a
+      revisão das falas, são 227 mensagens mudadas.
+    - Apoios de Dozla e Garcia refeitos a partir do japonês, e bebidas
+      cortadas pela versão americana de volta em outros apoios.
+    - Títulos e linhas cortados nos finais dos personagens, rótulos cortados
+      no transporte, restos de inglês ("Some") e frases coladas: corrigidos.
 
   v0.9.2 (26/12/2026)
     - Dois nomes ajustados ao padrão das outras traduções de Fire Emblem do

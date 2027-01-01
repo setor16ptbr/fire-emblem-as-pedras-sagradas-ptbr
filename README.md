@@ -29,6 +29,14 @@ ROM americana.
 - As letras que faltavam na fonte (ã, õ, Ã, Õ) foram desenhadas.
 - As classes têm forma feminina: Vanessa é Cavaleira Pégaso, Lute é Maga.
 
+## O que muda no jogo
+
+Só duas coisas: as lojas secretas dos capítulos 14 e 19. As versões americana e japonesa
+vendem itens diferentes nelas, e aqui cada loja junta as duas listas. A do 19 tem todos os
+17 itens. A do 14 tem 20, o máximo que o jogo mostra, e quatro armas da americana ficaram
+de fora. Preços, fases e o resto do jogo são os da versão americana. As listas completas
+estão na seção 5.7 do [LEIAME.txt](LEIAME.txt).
+
 ## O mesmo padrão em toda a série
 
 Itens, armas, magias, classes e siglas seguem um glossário só, comum a todas as
@@ -36,6 +44,7 @@ traduções de Fire Emblem do Setor 16. Quem jogou uma se acha nas outras:
 
 - [A Espada do Selo](https://github.com/setor16ptbr/fire-emblem-a-espada-do-selo-ptbr) (GBA)
 - [A Espada Ardente](https://github.com/setor16ptbr/fire-emblem-a-espada-ardente-ptbr) (GBA)
+- [Genealogia da Guerra Santa](https://github.com/setor16ptbr/fire-emblem-genealogia-da-guerra-santa-ptbr) (Super Famicom)
 - [Nova Trácia](https://github.com/setor16ptbr/nova-tracia) (Super Famicom)
 - [Dragão das Sombras](https://github.com/setor16ptbr/fire-emblem-dragao-das-sombras-ptbr) (DS)
 - [Novo Mistério do Emblema](https://github.com/setor16ptbr/fire-emblem-novo-misterio-do-emblema-ptbr) (DS)
@@ -62,7 +71,7 @@ nenhum patch:
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.gba`, 16.777.216 bytes) | `A47246AE` | `c25b145e37456171ada4b0d440bf88a19f4d509f` |
-| Traduzida v0.9.2 (33.554.432 bytes) | `8D759109` | `38a3297d0833601941c16d7cab828d59f53ff16c` |
+| Traduzida v0.9.3 (33.554.432 bytes) | `1F15E69D` | `96441503af2363423b0a2c21a082610b704d9186` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. As ROMs europeia, japonesa e do Virtual Console **não**
@@ -103,6 +112,8 @@ Brazilian Portuguese translation of *Fire Emblem: The Sacred Stones* (Game Boy
 Advance) by Setor 16, released as *As Pedras Sagradas*. Translated from scratch with the
 American and Japanese scripts side by side; the in-game graphics were redrawn in
 Portuguese, and item, class and weapon names match our other Fire Emblem translations.
+One gameplay change: the secret shops in chapters 14 and 19 combine the American and
+Japanese item lists.
 Download the BPS patch from [Releases](../../releases/latest) and apply it to the clean
 American ROM *Fire Emblem: The Sacred Stones (USA, Australia)* (CRC32 `A47246AE`). Made
 with AI assistance (Claude and Gemini) under human direction and review. The game has not been beaten from start to finish with the patch yet, nor tested on real hardware.
