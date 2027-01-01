@@ -8,7 +8,7 @@ Feita do zero pelo **Setor 16**.
 
 **[Baixar a versão mais recente (Releases)](../../releases/latest)**
 
-> **Aviso:** O jogo ainda não foi zerado do começo ao fim com a tradução nem testado em um console de verdade. Qualquer bug, é só avisar: [abra uma issue](../../issues).
+> **Aviso:** O jogo ainda não foi jogado até o fim com a tradução, nem testado em um console de verdade. Qualquer bug, é só avisar: [abra uma issue](../../issues).
 
 O pacote traz o patch em BPS, o `LEIAME.txt` com todas as instruções e alguns
 prints. Nenhum arquivo do jogo é distribuído: você aplica o patch na sua própria
@@ -71,7 +71,7 @@ nenhum patch:
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.gba`, 16.777.216 bytes) | `A47246AE` | `c25b145e37456171ada4b0d440bf88a19f4d509f` |
-| Traduzida v0.9.3 (33.554.432 bytes) | `1F15E69D` | `96441503af2363423b0a2c21a082610b704d9186` |
+| Traduzida v1.0 (33.554.432 bytes) | `00069417` | `994d83b9d3a5958d1e7ca2eb07897f9a2ffe3188` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. As ROMs europeia, japonesa e do Virtual Console **não**
@@ -116,5 +116,5 @@ One gameplay change: the secret shops in chapters 14 and 19 combine the American
 Japanese item lists.
 Download the BPS patch from [Releases](../../releases/latest) and apply it to the clean
 American ROM *Fire Emblem: The Sacred Stones (USA, Australia)* (CRC32 `A47246AE`). Made
-with AI assistance (Claude and Gemini) under human direction and review. The game has not been beaten from start to finish with the patch yet, nor tested on real hardware.
+with AI assistance (Claude and Gemini) under human direction and review. The game has not been played through to the end with the patch yet, nor tested on real hardware.
 No game data is included.

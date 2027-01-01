@@ -1,5 +1,16 @@
 # Histórico de versões
 
+## v1.0 (01/01/2027)
+
+- O objeto da história agora se chama "Emblema de Fogo". "Fire Emblem" continua no nome
+  da série e do jogo.
+- Cargos, títulos e nomes com a mesma grafia no jogo: Cavaleiros de Frelia, Cavaleiros de
+  Rausten, Império de Grado, manaketes.
+- Gerik agora chama a avó de Saleh de "Vovó", como os outros personagens, e uma fala dele
+  no apoio com Saleh foi corrigida pelo japonês.
+- São 29 trocas, só de texto. Gráficos, lojas e o resto do jogo são os mesmos da v0.9.3.
+- O jogo ainda não foi jogado até o fim com a tradução.
+
 ## v0.9.3 (31/12/2026)
 
 ### Mudança no jogo

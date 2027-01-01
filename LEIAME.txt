@@ -14,8 +14,8 @@
                       FIRE EMBLEM: AS PEDRAS SAGRADAS
                        Fire Emblem: The Sacred Stones
                     tradução para o português do Brasil
-                              versão 0.9.3
-                         31 de dezembro de 2026
+                              versão 1.0
+                         1 de janeiro de 2027
 
 ================================================================================
  ÍNDICE
@@ -101,7 +101,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Fire Emblem - The Sacred Stones (USA, Australia) [PT-BR v0.9.3] (Setor 16).bps
+  Arquivo: Fire Emblem - The Sacred Stones (USA, Australia) [PT-BR v1.0] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -112,15 +112,19 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 33.554.432 bytes
-      CRC32   : 1F15E69D
-      SHA-1   : 96441503af2363423b0a2c21a082610b704d9186
+      CRC32   : 00069417
+      SHA-1   : 994d83b9d3a5958d1e7ca2eb07897f9a2ffe3188
 
   Abra a ROM no emulador. A tela-título deve mostrar "As Pedras Sagradas" e,
   embaixo, "Tradução: Setor 16".
 
-  Saves: comece um jogo novo. Não testamos saves (.sav) da versão americana
-  nem de outras traduções. Se for tentar com o seu, guarde uma cópia antes.
-  Estados salvos do emulador, feitos em outra ROM, não servem.
+  Saves: um save (.sav) da v0.9.3 abriu na v1.0 no nosso teste, feito no
+  prólogo. Para continuar a sua partida, guarde uma cópia e deixe o .sav com
+  o mesmo nome da ROM nova.
+
+  Nos outros casos, comece um jogo novo. Não testamos saves da versão
+  americana nem de outras traduções. Estados salvos do emulador, feitos em
+  outra ROM, não servem.
 
 ================================================================================
  5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
@@ -148,6 +152,8 @@
     聖魔の光石 ............ As Pedras Sagradas, pelo título americano
     聖石 .................. Pedra Sagrada
     魔王 .................. Rei Demoníaco, como no Fire Emblem Heroes
+    ファイアーエムブレム .. Emblema de Fogo, o objeto da história. "Fire
+                            Emblem" fica no nome da série e do jogo
     帝国三騎 .............. Trio Imperial
     generais de Grado ..... Obsidiana, Pedra do Sol, Pedra da Lua, Fluorita,
                             Olho de Tigre e Berilo Sangrento
@@ -206,8 +212,8 @@
  6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
 ================================================================================
 
-  - O jogo ainda não foi zerado do começo ao fim com a tradução nem testado
-    em um console de verdade.
+  - O jogo ainda não foi jogado até o fim com a tradução, nem testado em um
+    console de verdade.
   - A ROM traduzida tem 32 MB, o tamanho máximo de um cartucho de Game Boy
     Advance. Não foi testada em flashcart.
   - A Arena Link foi traduzida, mas não testada entre dois aparelhos.
@@ -273,6 +279,15 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v1.0 (01/01/2027)
+    - O objeto da história agora se chama "Emblema de Fogo". "Fire Emblem"
+      continua no nome da série e do jogo.
+    - Cargos, títulos e nomes com a mesma grafia: Cavaleiros de Frelia,
+      Cavaleiros de Rausten, Império de Grado, manaketes.
+    - Gerik chama a avó de Saleh de "Vovó", como os outros personagens, e
+      uma fala dele no apoio com Saleh foi corrigida pelo japonês.
+    - São 29 trocas, só de texto.
 
   v0.9.3 (31/12/2026)
     Mudança no jogo:
